@@ -26,9 +26,9 @@ Paquete raíz: `co.ufps.refupet`.
 
 | Capa | Paquetes |
 |---|---|
-| domain | `entities`, `valueobjects`, `ids`, `enums`, `exceptions`, `repositories` |
-| application | `commands.<módulo>`, `queries.<módulo>`, `handlers.<módulo>`, `dto`, `services` |
-| infrastructure | `persistence.memory`, `config` |
+| domain | `<módulo>` (`usuario`, `animal`, `clinica`, `cuarentena`, `adopcion`): entidades, IDs, Value Objects, enums, excepciones y contrato de repositorio de cada módulo; en la raíz, lo compartido (`DomainException`, `InvalidDomainDataException`, `ResourceNotFoundException`, `Identificador`, `Validaciones`) |
+| application | `<módulo>` (`usuario`, `animal`, `clinica`, `cuarentena`, `adopcion`, `seguridad`): Commands, Queries, Handlers, DTOs y Services de cada módulo; en la raíz, lo compartido (`Entrada`, `FechaOperacion`) |
+| infrastructure | `persistence.jpa.<módulo>` (`usuario`, `animal`, `clinica`, `cuarentena`, `adopcion`): entidades JPA, mappers e implementaciones JPA de los repositorios de cada módulo; `persistence.memory`, `config` |
 
 Módulos funcionales: `usuario`, `animal`, `clinica`, `cuarentena`, `adopcion` y `seguridad` (control de permisos).
 
